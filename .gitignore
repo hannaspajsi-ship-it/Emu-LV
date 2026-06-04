@@ -1,0 +1,14 @@
+# MounRiver / сборка
+obj/
+Debug/*.o
+Debug/*.d
+Debug/*.elf
+Debug/*.bin
+Debug/*.hex
+Debug/*.map
+*.o
+*.d
+
+# Системное
+.DS_Store
+Thumbs.db
